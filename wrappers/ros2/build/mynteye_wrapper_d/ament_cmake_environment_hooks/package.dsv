@@ -1,0 +1,4 @@
+source;share/mynteye_wrapper_d/local_setup.bash
+source;share/mynteye_wrapper_d/local_setup.dsv
+source;share/mynteye_wrapper_d/local_setup.sh
+source;share/mynteye_wrapper_d/local_setup.zsh

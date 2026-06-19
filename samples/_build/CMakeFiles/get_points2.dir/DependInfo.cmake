@@ -1,0 +1,20 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  )
+
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/samples/src/points/get_points2.cc" "CMakeFiles/get_points2.dir/src/points/get_points2.cc.o" "gcc" "CMakeFiles/get_points2.dir/src/points/get_points2.cc.o.d"
+  "/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/samples/src/util/pc_utils.cc" "CMakeFiles/get_points2.dir/src/util/pc_utils.cc.o" "gcc" "CMakeFiles/get_points2.dir/src/util/pc_utils.cc.o.d"
+  )
+
+# Targets to which this target links.
+set(CMAKE_TARGET_LINKED_INFO_FILES
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")

@@ -1,0 +1,21 @@
+In file included from /home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/include/mynteyed/device/image.h:28,
+                 from /home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/include/mynteyed/device/colorizer.h:18,
+                 from /home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/include/mynteyed/camera.h:25,
+                 from /home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/mynteye_wrapper_d_node.cc:39:
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/include/mynteyed/device/types.h:156:12: warning: ISO C++ prohibits anonymous structs [-Wpedantic]
+  156 |     struct {
+      |            ^
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/mynteye_wrapper_d_node.cc: In constructor ‘mynteyed::MYNTEYEWrapperNode::MYNTEYEWrapperNode()’:
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/mynteye_wrapper_d_node.cc:1249:8: warning: ‘mynteyed::MYNTEYEWrapperNode::motion_intrinsics_enabled_’ will be initialized after [-Wreorder]
+ 1249 |   bool motion_intrinsics_enabled_;
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/mynteye_wrapper_d_node.cc:1216:8: warning:   ‘bool mynteyed::MYNTEYEWrapperNode::depth_stream_available_’ [-Wreorder]
+ 1216 |   bool depth_stream_available_;
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/mynteye_wrapper_d_node.cc:79:3: warning:   when initialized here [-Wreorder]
+   79 |   MYNTEYEWrapperNode()
+      |   ^~~~~~~~~~~~~~~~~~
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/mynteye_wrapper_d_node.cc: In member function ‘void mynteyed::MYNTEYEWrapperNode::getParams(std::shared_ptr<mynteye_wrapper_d::srv::GetParams_Request_<std::allocator<void> > >, std::shared_ptr<mynteye_wrapper_d::srv::GetParams_Response_<std::allocator<void> > >)’:
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/mynteye_wrapper_d_node.cc:1001:14: warning: unused variable ‘in_ok’ [-Wunused-variable]
+ 1001 |         bool in_ok;
+      |              ^~~~~

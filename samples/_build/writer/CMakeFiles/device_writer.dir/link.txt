@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../_output/lib/writer/libdevice_writer.a CMakeFiles/device_writer.dir/device_writer.cc.o
+/usr/bin/ranlib ../../_output/lib/writer/libdevice_writer.a

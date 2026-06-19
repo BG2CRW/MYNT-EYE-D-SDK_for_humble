@@ -1,0 +1,22 @@
+mynteye_wrapper_d:
+  ros__parameters:
+    dev_index: 0
+    framerate: 30
+    dev_mode: 2          # 0=color, 1=depth, 2=color+depth (requires MYNT at /dev/video0-3 or eSPDI patch)
+    color_mode: 0        # 0=raw, 1=rectified
+    depth_mode: 0        # 0=raw (required for point cloud)
+    stream_mode: 2       # 2=1280x720 color+depth; 3=2560x720 stereo (right eye)
+    color_stream_format: 1   # 0=MJPG, 1=YUYV
+    depth_stream_format: 1   # must be YUYV (1)
+    depth_type: 0
+    state_ae: true
+    state_awb: true
+    ir_intensity: 4
+    ir_depth_only: false
+    imu_timestamp_align: true
+    enable_imu_on_start: true
+    enable_depth_on_start: true
+    points_frequency: 10
+    points_factor: 1000.0
+    gravity: 9.8
+    mesh_file: "D-0315.obj"

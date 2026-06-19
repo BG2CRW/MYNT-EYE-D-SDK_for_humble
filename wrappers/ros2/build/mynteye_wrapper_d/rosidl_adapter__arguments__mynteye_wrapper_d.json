@@ -1,0 +1,7 @@
+{
+  "package_name": "mynteye_wrapper_d",
+  "non_idl_tuples": [
+    "/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d:msg/Temp.msg",
+    "/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d:srv/GetParams.srv"
+  ]
+}

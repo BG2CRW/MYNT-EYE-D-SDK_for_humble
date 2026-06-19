@@ -1,0 +1,4 @@
+source;share/mynteye_wrapper_d/environment/ament_prefix_path.sh
+source;share/mynteye_wrapper_d/environment/library_path.sh
+source;share/mynteye_wrapper_d/environment/path.sh
+source;share/mynteye_wrapper_d/environment/pythonpath.sh

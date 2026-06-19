@@ -1,0 +1,1 @@
+['-DCMAKE_PREFIX_PATH=/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/_install/lib/cmake', '-DCMAKE_IGNORE_PATH=/home/chaofan/anaconda3']

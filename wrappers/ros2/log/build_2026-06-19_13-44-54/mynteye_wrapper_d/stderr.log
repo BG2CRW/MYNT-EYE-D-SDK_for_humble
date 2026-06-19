@@ -1,0 +1,32 @@
+In file included from /home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/pointcloud_generator.cc:14:
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/pointcloud_generator.h: In constructor ‘mynteyed::PointCloudGenerator::PointCloudGenerator(mynteyed::CameraIntrinsics, mynteyed::PointCloudGenerator::Callback, double, int32_t)’:
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/pointcloud_generator.h:74:8: warning: ‘mynteyed::PointCloudGenerator::generating_’ will be initialized after [-Wreorder]
+   74 |   bool generating_;
+      |        ^~~~~~~~~~~
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/pointcloud_generator.h:72:10: warning:   ‘double mynteyed::PointCloudGenerator::factor_’ [-Wreorder]
+   72 |   double factor_;
+      |          ^~~~~~~
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/pointcloud_generator.cc:20:1: warning:   when initialized here [-Wreorder]
+   20 | PointCloudGenerator::PointCloudGenerator(CameraIntrinsics in, Callback callback,
+      | ^~~~~~~~~~~~~~~~~~~
+In file included from /home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/include/mynteyed/device/image.h:28,
+                 from /home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/include/mynteyed/device/colorizer.h:18,
+                 from /home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/include/mynteyed/camera.h:25,
+                 from /home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/mynteye_wrapper_d_node.cc:37:
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/include/mynteyed/device/types.h:156:12: warning: ISO C++ prohibits anonymous structs [-Wpedantic]
+  156 |     struct {
+      |            ^
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/mynteye_wrapper_d_node.cc: In member function ‘void mynteyed::MYNTEYEWrapperNode::getParams(std::shared_ptr<mynteye_wrapper_d::srv::GetParams_Request_<std::allocator<void> > >, std::shared_ptr<mynteye_wrapper_d::srv::GetParams_Response_<std::allocator<void> > >)’:
+/home/chaofan/mynteye_driver/src/MYNT-EYE-D-SDK/wrappers/ros2/src/mynteye_wrapper_d/src/mynteye_wrapper_d_node.cc:927:14: warning: unused variable ‘in_ok’ [-Wunused-variable]
+  927 |         bool in_ok;
+      |              ^~~~~
+/usr/bin/ld: /opt/ros/humble/lib/librcl_logging_spdlog.so: undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v8::basic_string_view<char>, spdlog::level::level_enum, fmt::v8::basic_string_view<char>)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/mynteye_listener_d.dir/build.make:237: mynteye_listener_d] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:670: CMakeFiles/mynteye_listener_d.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+/usr/bin/ld: /opt/ros/humble/lib/librcl_logging_spdlog.so: undefined reference to `spdlog::details::log_msg::log_msg(spdlog::source_loc, fmt::v8::basic_string_view<char>, spdlog::level::level_enum, fmt::v8::basic_string_view<char>)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/mynteye_wrapper_d_node.dir/build.make:275: mynteye_wrapper_d_node] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:643: CMakeFiles/mynteye_wrapper_d_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

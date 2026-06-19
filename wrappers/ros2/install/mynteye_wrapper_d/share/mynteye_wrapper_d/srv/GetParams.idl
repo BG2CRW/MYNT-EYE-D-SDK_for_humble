@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from mynteye_wrapper_d/srv/GetParams.srv
+// generated code does not contain a copyright notice
+
+
+module mynteye_wrapper_d {
+  module srv {
+    module GetParams_Request_Constants {
+      const uint32 IMG_INTRINSICS = 0;
+      const uint32 IMG_EXTRINSICS_RTOL = 1;
+      const uint32 IMU_INTRINSICS = 2;
+      const uint32 IMU_EXTRINSICS = 3;
+    };
+    struct GetParams_Request {
+      uint32 key;
+    };
+    struct GetParams_Response {
+      string value;
+    };
+  };
+};
